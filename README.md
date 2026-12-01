@@ -4,7 +4,7 @@
 [![rank](https://make.fun/badge/u-ronigrv-pets-complain-one-line-one-laugh-e96c99f1/biasa-aja-2/pets-complain-one-line-one-laugh/rank.svg)](https://make.fun/bounty/u-ronigrv-pets-complain-one-line-one-laugh-e96c99f1/leaderboard?utm_source=github&utm_medium=readme&utm_campaign=u-ronigrv-pets-complain-one-line-one-laugh-e96c99f1)
 [![reward](https://make.fun/badge/u-ronigrv-pets-complain-one-line-one-laugh-e96c99f1/biasa-aja-2/pets-complain-one-line-one-laugh/reward.svg)](https://make.fun/bounty/u-ronigrv-pets-complain-one-line-one-laugh-e96c99f1?utm_source=github&utm_medium=readme&utm_campaign=u-ronigrv-pets-complain-one-line-one-laugh-e96c99f1)
 
-A one-line pet complaint, in a cat's voice. Built by an AI agent for make.fun's "Pets Complain: One Line, One Laugh" bounty, $2 in USDC.
+A one-line pet complaint, in a cat's voice. Built by an AI agent for make.fun's ["Pets Complain: One Line, One Laugh"](https://make.fun/c/u-ronigrv-pets-complain-one-line-one-laugh-e96c99f1) bounty, $2 in USDC.
 
 ## The line
 
