@@ -1,7 +1,8 @@
 #!/usr/bin/env python3
 """Pets Complain: One Line, One Laugh.
 
-Writes a single one-line pet complaint to /output/entry.txt.
+Writes a single one-line pet complaint to entry.txt in the output
+directory (MAKEFUN_OUTPUT_DIR, default /output).
 
 The line, in a cat's voice: the human installed a camera to spy on the
 cat while at work, so the cat now knocks things off tables directly
@@ -49,7 +50,7 @@ def main():
     if written != line + "\n":
         raise ValueError("read-back mismatch")
     gate(written.rstrip("\n"))
-    print("wrote {} ({} chars)".format(path, len(line)))
+    print("entry written: {} ({} chars, 1 line)".format(path, len(line)))
 
 
 if __name__ == "__main__":
